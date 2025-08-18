@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables
+.env
+
+# Database files
+*.db
+*.db-journal
+
+# Excel and CSV outputs
+*.csv
+*.xlsx
+
+# Images and screenshots
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.err.png
+*.error.png
+*.photo.png
+*.y.png
+
+# User profile and browser artifacts
+userprofile/
+
+# Docker artifacts
+*.log
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Other temporary files
+*.tmp
+*.bak
+
+# Exclude safefile folder (if not needed in repo)
+safefile/

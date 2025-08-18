@@ -1,0 +1,339 @@
+[
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1766671987,
+        "httpOnly": true,
+        "name": "ttwid",
+        "path": "/",
+        "sameSite": "None",
+        "secure": true,
+        "value": "1%7CrbqdPmmG3oicnN3YLTYvQa1WOzWpEUty3g-xHshQAEo%7C1735135987%7Cc4e82d3ae1a5f4b713f1e50825b1c04360de3ec25c98833b0ce8016d011bcf31"
+    },
+    {
+        "domain": "www.tiktok.com",
+        "expiry": 1742912049,
+        "httpOnly": false,
+        "name": "msToken",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "4mj0nR9u6PYI8afVd380Dmz8JHrK3Ol_duqEFojn_egfYhHViFwm0VvDRGU_QSLyoxhnK540GBVLG6508T9CzVi2L6RC85wTtHOgRhA-IfY0kkpqnhCuhaN4JsbLG-QJYR9udhD4rAyCbBuVa13gj12y_gLdNQ=="
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1766671983,
+        "httpOnly": true,
+        "name": "odin_tt",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "2586e177bbdcbf3eab13a8df5fb935f23599add11d44852e9c86335e619584d26e83ffa1e14bb339831fd1bde61162d90b09bb864e3f62451e7c33a349d30f05ef75e0318767de4b3794eec89e734a59"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1766671983,
+        "httpOnly": true,
+        "name": "tt-target-idc-sign",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "g7JoHYWwhBSok4VcWG0cuI1rRd_EkJ9BatU8lIWG2b9IeYOqrUgSSx4pr7OqRCBSB_R1dtc5p0QgCIUIT2yYyKcgE9ScA7FZ0YdpMT9_0UA6Dlwlo3ynXG2obNfu89dbPOy5JM5dXm66D-MkzMcb-1dZUBWxJuBtY4xKvUtwkINQq91JrrtkOgcOymlaPIl-7AO9_mT-ICnFR01sw41iiNGIcaULZBlQOednQ4nu-TXaQxN7hANKpj4U5e29yf-rJENOszfzP3z-WO6SPhWx_tNyiGvRHtLMuAppqxoxjdbYgLjI-Fq9pfzsklqaVfhfzYCBb8x2caXLogaWRibq1HrzyloZ_kIWa6eXLxDztKIiuCYiI8hRXD2e6z8p1cLIBXeeaKfkzMqHy05XHTfZW0mZy7j4Yd61T-a_WEM7fitjUn7-n5d8-nNk6jNb_j_LAKHZQ3y6UpfdNI38iOrT2kzQ43o1rGUPO8yREvvA0PDp6xY1TKkaLBvfXcQcdPHd"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "ssid_ucp_v1",
+        "path": "/",
+        "sameSite": "None",
+        "secure": true,
+        "value": "1.0.0-KGM0ODBlMjk1YWRlZTAxMGQ3YmVhOWJlZjhhYzlkZDQzMWE4OWVhYTcKIgihiKf8_Yjy-WYQ7qWwuwYYswsgDDDUkM-3BjgBQOoHSAQQBRoIdXNlYXN0MmEiIDQwMGJjYjhmMDNlM2ZmMWRmNDY3YzU3NjUwMGMxOWJh"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "sid_tt",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "400bcb8f03e3ff1df467c576500c19ba"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1740319982,
+        "httpOnly": true,
+        "name": "multi_sids",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "7418493222227919905%3A400bcb8f03e3ff1df467c576500c19ba"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1736000049,
+        "httpOnly": false,
+        "name": "msToken",
+        "path": "/",
+        "sameSite": "None",
+        "secure": true,
+        "value": "4mj0nR9u6PYI8afVd380Dmz8JHrK3Ol_duqEFojn_egfYhHViFwm0VvDRGU_QSLyoxhnK540GBVLG6508T9CzVi2L6RC85wTtHOgRhA-IfY0kkpqnhCuhaN4JsbLG-QJYR9udhD4rAyCbBuVa13gj12y_gLdNQ=="
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1740319947,
+        "httpOnly": false,
+        "name": "passport_csrf_token_default",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "9299fa6c4393ebb77205bab0f3cf2a1e"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687985,
+        "httpOnly": true,
+        "name": "tt_chain_token",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "D1szuEO7/4+vH/6dYSMB6Q=="
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "tt-target-idc",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "useast2a"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1740319947,
+        "httpOnly": false,
+        "name": "passport_csrf_token",
+        "path": "/",
+        "sameSite": "None",
+        "secure": true,
+        "value": "9299fa6c4393ebb77205bab0f3cf2a1e"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "uid_tt_ss",
+        "path": "/",
+        "sameSite": "None",
+        "secure": true,
+        "value": "4a49026ca88fc44854c7a2b4289861b2a78072908bbc0fcbd1bbbe1dcd2b83c1"
+    },
+    {
+        "domain": ".www.tiktok.com",
+        "expiry": 1754421095,
+        "httpOnly": false,
+        "name": "delay_guest_mode_vid",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "5"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "sessionid_ss",
+        "path": "/",
+        "sameSite": "None",
+        "secure": true,
+        "value": "400bcb8f03e3ff1df467c576500c19ba"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1766239982,
+        "httpOnly": true,
+        "name": "sid_guard",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "400bcb8f03e3ff1df467c576500c19ba%7C1735135982%7C15552000%7CMon%2C+23-Jun-2025+14%3A13%3A02+GMT"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "store-country-code",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "gb"
+    },
+    {
+        "domain": "www.tiktok.com",
+        "expiry": 1742911982,
+        "httpOnly": false,
+        "name": "last_login_method",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "email"
+    },
+    {
+        "domain": ".www.tiktok.com",
+        "expiry": 1736780429,
+        "httpOnly": false,
+        "name": "last_login_method",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "email"
+    },
+    {
+        "domain": ".www.tiktok.com",
+        "expiry": 1735567943,
+        "httpOnly": false,
+        "name": "perf_feed_cache",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "{%22expireTimestamp%22:1735308000000%2C%22itemIds%22:[%227438272594744249607%22%2C%227424446020408397074%22%2C%227422556784352709896%22]}"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "sid_ucp_v1",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "1.0.0-KGM0ODBlMjk1YWRlZTAxMGQ3YmVhOWJlZjhhYzlkZDQzMWE4OWVhYTcKIgihiKf8_Yjy-WYQ7qWwuwYYswsgDDDUkM-3BjgBQOoHSAQQBRoIdXNlYXN0MmEiIDQwMGJjYjhmMDNlM2ZmMWRmNDY3YzU3NjUwMGMxOWJh"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1766671982,
+        "httpOnly": true,
+        "name": "d_ticket",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "d91be2591638decfb4008b3d77c2a2ff0af0c"
+    },
+    {
+        "domain": ".www.tiktok.com",
+        "httpOnly": false,
+        "name": "passport_fe_beating_status",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "true"
+    },
+    {
+        "domain": ".tiktok.com",
+        "httpOnly": true,
+        "name": "tt_csrf_token",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "ZqglS9xu-XHyAN9IQQIe4pgXpTk9b7_TJlfU"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "store-country-code-src",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "uid"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "store-idc",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "useast2a"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1740319982,
+        "httpOnly": true,
+        "name": "cmpl_token",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "AgQQAPOYF-RO0rbNJuBXux0Y_WdMZ8Maf4enYNrcYQ"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1735143184,
+        "httpOnly": false,
+        "name": "ak_bmsc",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "9766E9E134737BB6852DF77E8F095FEE~000000000000000000000000000000~YAAQBgXMxE+MQuWTAQAAjf4p/hqIpWmOPIgTnJjoYLX/PEEyeybqCHZuw+A2BLmeKK9XLVT95y/VCMF8Rf3fSMMLQhL0d0cA/DW1ih7a0w0bV5fhWJ05lDtHeJW+y0hCR4ZUHmhQaSmZQZ3WMaWPysbqTRcmocNGRTqvLJqFvOtAenNwZmqWNCqV/hvvHotW/yhZArdmkR91b6MqldKO+EnnHWTpoBrdv3TvOx6N8gb5lH4Or+fsRo8XuRldxRsdKEdm0O+CKoMvSy8TwqW0rhF8U6gNhxEqrnemdLkoOnfBLHH3p2ChRh8LPfKJclDk6GtZvbx5a5xuOPefVygtE8CzAOgMKdkLP79IErFeWOvEpI2eqk6UGzfruaqZ0+mb3vBRJX0c1bw4"
+    },
+    {
+        "domain": ".tiktok.com",
+        "httpOnly": false,
+        "name": "s_v_web_id",
+        "path": "/",
+        "sameSite": "None",
+        "secure": true,
+        "value": "verify_m2akldiu_g3dBnIeZ_dwRB_4d3L_BMap_37rmX7RP3vhI"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "sessionid",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "400bcb8f03e3ff1df467c576500c19ba"
+    },
+    {
+        "domain": ".tiktok.com",
+        "expiry": 1750687982,
+        "httpOnly": true,
+        "name": "uid_tt",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "4a49026ca88fc44854c7a2b4289861b2a78072908bbc0fcbd1bbbe1dcd2b83c1"
+    },
+    {
+        "domain": ".www.tiktok.com",
+        "expiry": 1761055985,
+        "httpOnly": false,
+        "name": "tiktok_webapp_theme",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "dark"
+    },
+    {
+        "domain": ".www.tiktok.com",
+        "expiry": 1761055985,
+        "httpOnly": false,
+        "name": "tiktok_webapp_theme_source",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "system"
+    },
+    {
+        "domain": ".www.tiktok.com",
+        "expiry": 1736780500,
+        "httpOnly": false,
+        "name": "msToken",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "ja00dKLZX4a5qbhdhAt8JR1P_4j9sUcIu2NXsDi2kOHAci-DJFytc3oL4z0vHyX2vzKgkSVR1kc3IEIPO4lxV9_IKg8Nq5ylIJgFuSaujDGxJISvmOtfpLBShk-GgioqVrZhcWlgHyGh-mY="
+    }
+]
