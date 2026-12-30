@@ -1,4 +1,4 @@
-# TikTokScrapper
+# TikTokScraper
 
 A robust, automated TikTok scraping solution designed for reliability, scalability, and ease of use.
 
